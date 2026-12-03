@@ -8,6 +8,7 @@ it combines multiple peripheral interfaces (such as CAN, I2C and RS485 interface
 
 - [Purchase Link](https://www.waveshare.com/esp32-s3-touch-lcd-7.htm)
 - [Documentation](https://docs.waveshare.net/ESP32-S3-Touch-LCD-7)
+- [Factory firmware and flashing instructions](firmware/README.md)
 
 ![Product Image](./assets/Product-1.webp)
 
