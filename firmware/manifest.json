@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "products": [
+    {
+      "id": "esp32-s3-lcd-7",
+      "model": "ESP32-S3-LCD-7",
+      "readme": {
+        "en": "firmware/README.md",
+        "zh": "firmware/README_ZH.md"
+      },
+      "files": [
+        "firmware/ESP32-S3-LCD-7/ESP32-S3-LCD-7_FactoryOnly_20250208.bin"
+      ]
+    }
+  ]
+}
